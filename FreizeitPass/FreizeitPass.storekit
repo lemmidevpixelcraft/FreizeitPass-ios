@@ -1,0 +1,48 @@
+{
+  "appPolicies": {
+    "eula": "",
+    "policies": [
+      {
+        "locale": "en_US",
+        "policyText": "",
+        "policyURL": ""
+      }
+    ]
+  },
+  "identifier": "CF122BD7",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "C665ED10",
+      "localizations": [
+        {
+          "description": "Alle Funktionen freischalten!",
+          "displayName": "Freizeitpass Pro",
+          "locale": "de"
+        }
+      ],
+      "productID": "lemmidevpixelcraft.freizeitpass.pro",
+      "referenceName": "Freizeitpass Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_askToBuyEnabled": false,
+    "_billingGracePeriodEnabled": false,
+    "_billingIssuesEnabled": false,
+    "_disableDialogs": false,
+    "_failTransactionsEnabled": false,
+    "_locale": "de_AT",
+    "_renewalBillingIssuesEnabled": false,
+    "_storefront": "AUT",
+    "_storeKitErrors": [],
+    "_timeRate": 0
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

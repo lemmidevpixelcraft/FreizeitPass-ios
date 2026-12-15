@@ -1,0 +1,48 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F2540"/>
+    </linearGradient>
+  </defs>
+
+  <!-- rounded app-icon background -->
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="760" cy="280" r="96" fill="#FBBF24"/>
+
+  <!-- back mountain -->
+  <path d="M120 760 L360 420 L560 700 L700 520 L920 760 Z" fill="url(#rock)" opacity="0.85"/>
+  <!-- snow caps back -->
+  <path d="M300 498 L360 420 L424 510 L388 486 L356 520 L330 488 Z" fill="url(#snow)" opacity="0.8"/>
+
+  <!-- front mountain -->
+  <path d="M80 820 L300 470 L470 700 L600 540 L780 820 Z" fill="url(#snow)"/>
+  <path d="M80 820 L300 470 L380 600 L300 560 L240 640 L180 600 L80 820 Z" fill="url(#rock)" opacity="0.18"/>
+
+  <!-- cable-car line -->
+  <line x1="180" y1="430" x2="860" y2="300" stroke="#0F2540" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+  <!-- gondola cabin -->
+  <g transform="translate(470 360) rotate(-11)">
+    <rect x="-58" y="0" width="116" height="84" rx="20" fill="#EF4444"/>
+    <rect x="-44" y="16" width="88" height="34" rx="10" fill="#FFE4E6"/>
+    <rect x="-10" y="-26" width="20" height="28" rx="6" fill="#0F2540"/>
+  </g>
+
+  <!-- ticket notch badge -->
+  <g transform="translate(512 800)">
+    <rect x="-150" y="-44" width="300" height="120" rx="26" fill="#FFFFFF"/>
+    <circle cx="-150" cy="16" r="22" fill="url(#sky)"/>
+    <circle cx="150" cy="16" r="22" fill="url(#sky)"/>
+    <text x="0" y="34" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#0369A1" text-anchor="middle">FP</text>
+  </g>
+</svg>
